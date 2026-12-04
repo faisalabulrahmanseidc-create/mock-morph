@@ -1,0 +1,8 @@
+node_modules/
+dist/
+tmp/
+dev.log
+dev.pid
+android/build/
+android/app/assets/www/
+android/debug.keystore
